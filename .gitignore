@@ -1,0 +1,7 @@
+echo node_modules/ > .gitignore
+echo .env >> .gitignore
+echo .env.local >> .gitignore
+echo dist/ >> .gitignore
+echo build/ >> .gitignore
+echo coverage/ >> .gitignore
+echo *.log >> .gitignore
